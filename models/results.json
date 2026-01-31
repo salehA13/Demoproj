@@ -1,0 +1,147 @@
+{
+  "random_forest": {
+    "cv_accuracy_mean": 0.48637413394919166,
+    "cv_accuracy_std": 0.03739913622170376,
+    "test_accuracy": 0.45374449339207046,
+    "report": {
+      "A": {
+        "precision": 0.45569620253164556,
+        "recall": 0.5454545454545454,
+        "f1-score": 0.496551724137931,
+        "support": 66.0
+      },
+      "D": {
+        "precision": 0.2564102564102564,
+        "recall": 0.16393442622950818,
+        "f1-score": 0.2,
+        "support": 61.0
+      },
+      "H": {
+        "precision": 0.5229357798165137,
+        "recall": 0.57,
+        "f1-score": 0.5454545454545454,
+        "support": 100.0
+      },
+      "accuracy": 0.45374449339207046,
+      "macro avg": {
+        "precision": 0.4116807462528052,
+        "recall": 0.42646299056135123,
+        "f1-score": 0.4140020898641588,
+        "support": 227.0
+      },
+      "weighted avg": {
+        "precision": 0.43176455061570757,
+        "recall": 0.45374449339207046,
+        "f1-score": 0.43840470633725986,
+        "support": 227.0
+      }
+    }
+  },
+  "xgboost": {
+    "cv_accuracy_mean": 0.4628175519630485,
+    "cv_accuracy_std": 0.037768112880849206,
+    "test_accuracy": 0.44052863436123346,
+    "report": {
+      "A": {
+        "precision": 0.40476190476190477,
+        "recall": 0.5151515151515151,
+        "f1-score": 0.4533333333333333,
+        "support": 66.0
+      },
+      "D": {
+        "precision": 0.3125,
+        "recall": 0.16393442622950818,
+        "f1-score": 0.21505376344086022,
+        "support": 61.0
+      },
+      "H": {
+        "precision": 0.5045045045045045,
+        "recall": 0.56,
+        "f1-score": 0.5308056872037915,
+        "support": 100.0
+      },
+      "accuracy": 0.44052863436123346,
+      "macro avg": {
+        "precision": 0.4072554697554698,
+        "recall": 0.41302864712700776,
+        "f1-score": 0.3997309279926617,
+        "support": 227.0
+      },
+      "weighted avg": {
+        "precision": 0.4239085293600712,
+        "recall": 0.44052863436123346,
+        "f1-score": 0.42343104973687934,
+        "support": 227.0
+      }
+    }
+  },
+  "feature_importance": {
+    "random_forest": {
+      "season_ppg_diff": 0.08109666311594249,
+      "home_home_winrate": 0.058997894732065806,
+      "home_season_ppg": 0.04980591254569589,
+      "away_away_winrate": 0.048055984618287244,
+      "form_sot_diff": 0.04559656778004543,
+      "away_season_ppg": 0.043760288866592084,
+      "home_form_shots": 0.039881184406523114,
+      "away_form_shots": 0.03641192390921949,
+      "home_matches_played": 0.035973112345782265,
+      "away_matches_played": 0.03516019542218556,
+      "form_points_diff": 0.03473336401115818,
+      "h2h_home_winrate": 0.03377149748244061,
+      "home_form_corners": 0.03289963462820065,
+      "home_form_fouls": 0.03144072787408057,
+      "away_form_corners": 0.031161323866906124,
+      "away_form_fouls": 0.030344106282346857,
+      "home_form_sot": 0.029122575176307078,
+      "away_form_sot": 0.028338102596771265,
+      "home_goal_diff_form": 0.026150108174568965,
+      "form_goals_diff": 0.0251903774665025,
+      "away_goal_diff_form": 0.02454884367401758,
+      "away_form_goals_conceded": 0.023688922769101842,
+      "away_days_rest": 0.021198381560139985,
+      "home_form_points": 0.02082210723366745,
+      "away_form_goals_scored": 0.02079573481754721,
+      "home_form_goals_conceded": 0.02009581528960584,
+      "away_form_points": 0.0197283742486572,
+      "home_days_rest": 0.019289430652691546,
+      "home_form_goals_scored": 0.01901431689418866,
+      "h2h_total_matches": 0.018660185965926744,
+      "rest_diff": 0.014266341592833784
+    },
+    "xgboost": {
+      "season_ppg_diff": "0.063157536",
+      "form_sot_diff": "0.040567372",
+      "home_home_winrate": "0.03775406",
+      "form_points_diff": "0.03473911",
+      "away_goal_diff_form": "0.03369267",
+      "h2h_home_winrate": "0.03218532",
+      "away_days_rest": "0.03211787",
+      "home_form_corners": "0.031879097",
+      "home_form_shots": "0.03178754",
+      "away_form_goals_conceded": "0.031637914",
+      "home_season_ppg": "0.031531144",
+      "away_form_goals_scored": "0.03127649",
+      "away_away_winrate": "0.031113997",
+      "away_form_shots": "0.03097089",
+      "away_form_points": "0.030660914",
+      "away_matches_played": "0.03059552",
+      "away_season_ppg": "0.030489199",
+      "home_matches_played": "0.03042377",
+      "away_form_sot": "0.030409774",
+      "home_form_sot": "0.030246042",
+      "home_days_rest": "0.030089162",
+      "rest_diff": "0.029954372",
+      "home_form_goals_conceded": "0.029896662",
+      "away_form_corners": "0.02984144",
+      "home_goal_diff_form": "0.029814983",
+      "h2h_total_matches": "0.029763328",
+      "home_form_points": "0.02946397",
+      "away_form_fouls": "0.029028768",
+      "form_goals_diff": "0.02877052",
+      "home_form_goals_scored": "0.028073547",
+      "home_form_fouls": "0.028067116"
+    }
+  },
+  "best_model": "random_forest"
+}
